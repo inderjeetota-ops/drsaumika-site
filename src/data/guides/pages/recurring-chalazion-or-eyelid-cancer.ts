@@ -156,6 +156,24 @@ const guide: Guide = {
       ],
     },
     {
+      id: 'who-should-assess',
+      h2: t('Who should assess a lump that keeps coming back?', 'बार-बार लौटने वाली गांठ की जांच किसे करनी चाहिए?'),
+      paras: [
+        t(
+          'A lump that keeps returning on the eyelid is best assessed by an **oculoplasty and ocular oncology surgeon**. Telling a harmless chalazion from an eyelid cancer is a skill that needs this special training, and the same surgeon can then biopsy, remove the lump completely if needed, and rebuild the eyelid.',
+          'पलक पर बार-बार लौटने वाली गांठ की जांच **ओकुलोप्लास्टी और ओकुलर ऑन्कोलॉजी सर्जन** से करवाना सबसे अच्छा है। साधारण चालाज़ियन और पलक के कैंसर में फ़र्क पहचानना ऐसा कौशल है जिसके लिए यह विशेष प्रशिक्षण चाहिए, और वही सर्जन ज़रूरत पड़ने पर बायोप्सी, गांठ को पूरी तरह निकालना और पलक का पुनर्निर्माण कर सकते हैं।'
+        ),
+      ],
+      callout: {
+        tone: 'info',
+        title: t('See an oculoplasty and ocular oncology surgeon', 'ओकुलोप्लास्टी और ओकुलर ऑन्कोलॉजी सर्जन को दिखाएं'),
+        text: t(
+          'If a lump on your eyelid has come back, or looks different from a typical chalazion, have it examined by an oculoplasty and ocular oncology surgeon before it is treated again.',
+          'अगर आपकी पलक की गांठ दोबारा आई है, या साधारण चालाज़ियन से अलग दिखती है, तो दोबारा इलाज से पहले उसे ओकुलोप्लास्टी और ओकुलर ऑन्कोलॉजी सर्जन से दिखवाएं।'
+        ),
+      },
+    },
+    {
       id: 'questions-to-ask',
       h2: t('Questions to ask your doctor about a recurring lump', 'बार-बार होने वाली गांठ के बारे में डॉक्टर से पूछने योग्य सवाल'),
       bullets: [
@@ -194,8 +212,8 @@ const guide: Guide = {
       a: t('Practice varies. Many surgeons send tissue when a chalazion has recurred, looks atypical or occurs in an older adult. Ask your surgeon whether your removed tissue will be examined, and keep the report; it is useful if the lump ever comes back.', 'व्यवहार अलग-अलग है। कई सर्जन तब ऊतक भेजते हैं जब चालाज़ियन लौटा हो, असामान्य दिखे या बड़ी उम्र में हो। अपने सर्जन से पूछें कि आपका निकाला गया ऊतक जांचा जाएगा या नहीं, और रिपोर्ट संभालकर रखें; गांठ कभी लौटे तो यह काम आती है।'),
     },
     {
-      q: t('My chalazion keeps coming back in my child. Is it serious?', 'मेरे बच्चे का चालाज़ियन बार-बार आ रहा है। क्या यह गंभीर है?'),
-      a: t('In children, repeated chalazia are usually linked to blepharitis or blocked glands and are rarely cancer. Regular lid hygiene, treating inflammation and an eye check help. A lump that is growing quickly, bleeding or unusual should still be examined promptly.', 'बच्चों में बार-बार होने वाले चालाज़ियन आमतौर पर ब्लेफेराइटिस या ग्रंथियों के बंद होने से जुड़े होते हैं और कैंसर शायद ही होते हैं। पलक की नियमित सफ़ाई, सूजन का इलाज और आंख की जांच मदद करते हैं। जो गांठ तेज़ी से बढ़े, खून करे या असामान्य हो, उसे फिर भी तुरंत दिखाना चाहिए।'),
+      q: t('My child’s chalazion keeps coming back. Is it serious?', 'मेरे बच्चे का चालाज़ियन बार-बार आ रहा है। क्या यह गंभीर है?'),
+      a: t('In children, uncorrected refractive error (a need for glasses) is the most common reason for lumps and bumps in the eyelid, so an eye check with a glasses-power test is important. Repeated chalazia are also linked to blepharitis or blocked glands, and are rarely cancer. Regular lid hygiene and treating inflammation help. A lump that is growing quickly, bleeding or unusual should still be examined promptly.', 'बच्चों में पलक की गांठों का सबसे आम कारण चश्मे का नंबर (अपवर्तन दोष) है जिसका सुधार न हुआ हो, इसलिए चश्मे के नंबर की जांच सहित आंख की जांच ज़रूरी है। बार-बार होने वाले चालाज़ियन ब्लेफेराइटिस या ग्रंथियों के बंद होने से भी जुड़े हो सकते हैं और कैंसर शायद ही होते हैं। पलक की नियमित सफ़ाई और सूजन का इलाज मदद करते हैं। जो गांठ तेज़ी से बढ़े, खून करे या असामान्य हो, उसे फिर भी तुरंत दिखाना चाहिए।'),
     },
     {
       q: t('Is an eyelid biopsy painful or dangerous?', 'क्या पलक की बायोप्सी दर्दनाक या ख़तरनाक है?'),
@@ -249,6 +267,7 @@ const guide: Guide = {
 
   reviewerNotes: [
     'Pre-applied on 16 Nov 2026 from her ptosis/ectropion review: urgent/emergency boxes removed, hospital name taken out of the opening paragraph, search description and FAQ answers (kept in the \'Where\' line and credentials), and home-care/risk wording trimmed. Please check the page reads well without them.',
+    'Applied from her Pages review: child FAQ question reworded (“My child’s chalazion keeps coming back”) and uncorrected refractive error added as the most common cause of eyelid lumps in children. I added a new section “Who should assess a lump that keeps coming back?” from her highlight comment on seeing an oculoplasty and ocular oncology surgeon. Please confirm the wording and placement.',
     'Confirm the case descriptions match the consented case pages exactly (tarsal cyst: large persistent upper-eyelid swelling, previously treated as chalazion elsewhere, atypical features, excision biopsy, complete resolution, no recurrence; SGC: left lower eyelid, wide local excision with clear margins, cryotherapy, reconstruction, good healing at 2 weeks).',
     'Confirm the photo /photo-gallery-7.webp (recurrent chalazion) has patient consent for use on this page and that it fits the topic; caption wording to confirm.',
     'Confirm the warning-sign list and the "within days" urgency wording for rapidly growing, bleeding or ulcerated lumps.',
