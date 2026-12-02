@@ -144,14 +144,6 @@ const guide: Guide = {
           'प्रोबिंग में एक बहुत पतला, चिकना उपकरण आंसू के निकासी छिद्र से नली में डाला जाता है ताकि निचले सिरे की झिल्ली खुल जाए, और फिर द्रव बहाकर जांचा जाता है कि अब वह नाक में जा रहा है या नहीं (इसे सिरिंजिंग भी कहते हैं)। यह छोटी प्रक्रिया है। शिशुओं में यह आमतौर पर अस्पताल के ऑपरेशन थिएटर में जनरल एनेस्थीसिया या सिडेशन में होती है, ताकि शिशु स्थिर और आरामदेह रहे; एनेस्थेटिस्ट और सर्जन योजना समझाएंगे। कई शिशु उसी दिन घर चले जाते हैं।'
         ),
       ],
-      callout: {
-        tone: 'info',
-        title: t('Probing at a younger age', 'छोटी उम्र में प्रोबिंग'),
-        text: t(
-          'Some centres probe young infants in the clinic with numbing drops, and others prefer the operating theatre. Which is right depends on the baby’s age, the findings and the doctor’s judgement, so ask your doctor what is planned and why.',
-          'कुछ केंद्र छोटे शिशुओं में क्लिनिक में सुन्न करने वाली बूंदों से प्रोबिंग करते हैं, और कुछ ऑपरेशन थिएटर को तरजीह देते हैं। कौन-सा तरीका सही है, यह शिशु की उम्र, जांच के निष्कर्ष और डॉक्टर के निर्णय पर निर्भर है, इसलिए पूछें कि क्या योजना है और क्यों।'
-        ),
-      },
     },
     {
       id: 'if-probing-fails',
@@ -166,7 +158,7 @@ const guide: Guide = {
         t('**Repeat probing**, sometimes with a different technique', '**दोबारा प्रोबिंग**, कभी-कभी दूसरी तकनीक से'),
         t('**Silicone tube intubation:** a soft tube is left in the drainage channel for some weeks or months to keep it open, then removed', '**सिलिकॉन ट्यूब इंटुबेशन:** नली को खुला रखने के लिए कुछ हफ़्तों या महीनों तक एक मुलायम ट्यूब रखी जाती है, फिर हटा दी जाती है'),
         t('**Balloon dilation:** a tiny balloon is used to widen the duct', '**बैलून डायलेशन:** नली को चौड़ा करने के लिए छोटे गुब्बारे का उपयोग'),
-        t('**Dacryocystorhinostomy (DCR):** a new drainage route into the nose, which is kept for the rare child in whom other treatments have failed. It is the same family of operation described in our [DCR guide for adults](/dcr-surgery-in-lucknow)', '**डैक्रायोसिस्टोराइनोस्टोमी (DCR):** नाक में आंसू के लिए नया रास्ता बनाना, जो उन दुर्लभ बच्चों के लिए रखा जाता है जिनमें अन्य उपचार विफल हुए हों। यह उसी परिवार का ऑपरेशन है जो हमारी [वयस्कों के लिए DCR गाइड](/dcr-surgery-in-lucknow) में बताया गया है'),
+        t('**Dacryocystorhinostomy (DCR):** a new drainage route into the nose, which is kept for children in whom other treatments have failed. It is the same family of operation described in our [DCR guide for adults](/dcr-surgery-in-lucknow)', '**डैक्रायोसिस्टोराइनोस्टोमी (DCR):** नाक में आंसू के लिए नया रास्ता बनाना, जो उन बच्चों के लिए रखा जाता है जिनमें अन्य उपचार विफल हुए हों। यह उसी परिवार का ऑपरेशन है जो हमारी [वयस्कों के लिए DCR गाइड](/dcr-surgery-in-lucknow) में बताया गया है'),
       ],
     },
     {
@@ -265,10 +257,11 @@ const guide: Guide = {
     'Pre-applied on 16 Nov 2026 from her ptosis/ectropion review: urgent/emergency boxes removed, hospital name taken out of the opening paragraph, search description and FAQ answers (kept in the \'Where\' line and credentials), and home-care/risk wording trimmed. Please check the page reads well without them.',
     'Judgement call: the same-day warning (infected tear sac, congenital glaucoma) is kept as a normal bullet in the signs list instead of a red box. The \'go back the same day\' aftercare bullet and the FAQ emergency line were removed.',
     'Probing timing: wording is “often around 12 months if it persists, or earlier with repeated infections / swollen sac; your doctor will advise”. Confirm this matches her practice (some centres probe earlier, some in-office under topical anaesthesia).',
-    'Confirm probing/syringing in babies is done in the operating theatre under general anaesthesia or sedation at Alyantra, same-day discharge for many babies, and that she does not do in-office probing (the page only says other centres may).',
+    'Confirm probing/syringing in babies is done in the operating theatre under general anaesthesia or sedation at Alyantra, same-day discharge for many babies,.',
     'Confirm the massage technique (Crigler) steps and how many repetitions she advises; the page deliberately gives no numbers and asks parents to be shown by the doctor first.',
     'Confirm when she prescribes antibiotic drops (heavy purulent discharge / red eye); no drug names or doses are given.',
-    'Options after failed probing (repeat probing, silicone intubation, balloon dilation, DCR in rare cases) are described only as options that exist. Only probing/syringing and external DCR are confirmed services; confirm whether she offers intubation or balloon dilation, and edit the sentence if not.',
+    'Options after failed probing (repeat probing, silicone intubation, balloon dilation, DCR) are described only as options that exist. Only probing/syringing and external DCR are confirmed services; confirm whether she offers intubation or balloon dilation, and edit the sentence if not.',
+    'Applied from her Pages review: the “Probing at a younger age” box (clinic probing at other centres) was removed, and “rare” was dropped from the DCR option in the failed-probing list.',
     'Confirm the red-flag callout (dacryocystitis/dacryocele, fever, large cloudy light-sensitive eye = possible congenital glaucoma) is clinically acceptable and appropriately worded.',
     'Confirm aftercare wording (transient blood-stained fluid, short drops course, continued cleaning/massage).',
     'References: AAPOS nasolacrimal-duct-obstruction, AAO blocked-tear-duct (“What Is a Blocked Tear Duct?”) and EyeWiki Congenital_Nasolacrimal_Duct_Obstruction were fetched and verified. NHS URLs tried returned 404, so no NHS reference was used. The page makes no percentage claims.',
