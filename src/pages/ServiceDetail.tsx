@@ -257,6 +257,10 @@ const richEyelidContent = {
         a: "नहीं। हालांकि पलक की कई गांठें सौम्य होती हैं, फिर भी लगातार, बार-बार होने वाली या तेजी से बढ़ने वाली गांठों की हमेशा जांच की होनी चाहिए ताकि पलक के ट्यूमर की संभावना को खारिज किया जा सके।"
       },
       {
+        q: "क्या पलक की सर्जरी में दर्द होता है?",
+        a: "अधिकांश पलक प्रक्रियाएं लोकल एनेस्थीसिया में की जाती हैं, इसलिए आप जागते रहते हैं लेकिन उस जगह को सुन्न कर दिया जाता है। एक से दो सप्ताह तक कुछ दर्द, सूजन और नील पड़ना सामान्य है; रिकवरी का समय प्रक्रिया पर निर्भर करता है।"
+      },
+      {
         q: "क्या पलक की सर्जरी से दिखाई देने वाले निशान रह जाएंगे?",
         a: "जब भी संभव हो, दिखाई देने वाले निशान को कम करने के लिए चीरे प्राकृतिक पलक क्रीज के भीतर या मौजूदा त्वचा रेखाओं के साथ लगाए जाते हैं।"
       }
@@ -1584,31 +1588,31 @@ export default function ServiceDetail() {
 
   const seoData: Record<string, { title: string; desc: string }> = {
     'eyelid-disorders-eyelid-surgery': {
-      title: "Eyelid Surgery in Lucknow – Eyelid Specialist | Dr Saumika",
-      desc: "Eyelid surgery in Lucknow for ptosis (drooping eyelid), entropion, ectropion, eyelid lumps and tumours by oculoplasty surgeon Dr. Saumika Singh, Gomti Nagar."
+      title: "Eyelid Surgery in Lucknow – Ptosis, Entropion | Dr Saumika",
+      desc: "Eyelid surgery in Lucknow for drooping eyelid (ptosis), entropion, ectropion and eyelid lumps by fellowship-trained oculoplasty surgeon Dr. Saumika Singh."
     },
     'watering-eyes-tear-drainage-disorders': {
       title: "Watering Eyes & Tear Duct Treatment in Lucknow | Dr Saumika",
       desc: "Watering eyes and blocked tear duct treatment in Lucknow, including DCR surgery and baby tear-duct probing, by oculoplasty surgeon Dr. Saumika Singh."
     },
     'orbital-disorders-orbital-surgery': {
-      title: "Orbital Disorders & Surgery | Dr. Saumika Singh, Lucknow",
-      desc: "Diagnosis and surgical management of orbital diseases including thyroid eye disease, orbital tumours and fractures by Dr. Saumika Singh in Lucknow."
+      title: "Orbital Surgery in Lucknow – Thyroid Eye, Fractures | Dr Saumika",
+      desc: "Orbital surgery in Lucknow: diagnosis and surgical management of thyroid eye disease, orbital tumours and orbital fractures by oculoplasty surgeon Dr. Saumika Singh."
     },
     'eye-tumours-ocular-oncology': {
-      title: "Eye Tumours & Ocular Oncology | Dr. Saumika Singh, Lucknow",
-      desc: "Comprehensive care for eyelid, conjunctival and intraocular tumours from a fellowship-trained ocular oncology specialist in Lucknow."
+      title: "Eye Cancer Specialist in Lucknow – Ocular Oncology | Dr Saumika",
+      desc: "Eye cancer and eye tumour care in Lucknow: eyelid, conjunctival and intraocular tumours treated by ocular oncology specialist Dr. Saumika Singh."
     },
     'socket-reconstruction-artificial-eye-rehabilitation': {
-      title: "Artificial Eye in Lucknow – Socket Reconstruction | Dr Saumika",
+      title: "Artificial Eye & Socket Reconstruction in Lucknow | Dr Saumika",
       desc: "Artificial eye (ocular prosthesis) rehabilitation and socket reconstruction in Lucknow for patients who have lost an eye, by oculoplasty surgeon Dr. Saumika Singh."
     },
     'eye-trauma-eyelid-orbital-reconstruction': {
-      title: "Eye Trauma & Orbital Reconstruction | Dr. Saumika Singh",
-      desc: "Emergency and reconstructive surgery for eye, eyelid and orbital trauma by Dr. Saumika Singh, oculoplasty specialist in Lucknow."
+      title: "Eyelid & Orbital Trauma Surgery in Lucknow | Dr Saumika Singh",
+      desc: "Emergency and reconstructive surgery for eyelid injuries, orbital fractures and eye-socket trauma in Lucknow by oculoplasty specialist Dr. Saumika Singh, Gomti Nagar."
     },
     'botox-eyelid-cosmetic-surgery-periocular-aesthetics': {
-      title: "Botox Around the Eyes in Lucknow – Aesthetics | Dr Saumika",
+      title: "Botox Around Eyes & Blepharoplasty in Lucknow | Dr Saumika",
       desc: "Botox around the eyes, blepharoplasty and cosmetic eyelid surgery in Lucknow by oculoplasty specialist Dr. Saumika Singh, Gomti Nagar."
     },
     'why-choose-an-oculoplasty-ocular-oncology-specialist': {
@@ -1628,7 +1632,7 @@ export default function ServiceDetail() {
 
   const seoDataHi: Record<string, { title: string; desc: string }> = {
     'eyelid-disorders-eyelid-surgery': {
-      title: "लखनऊ में पलक सर्जरी – पलक रोग विशेषज्ञ | डॉ. सौमिका सिंह",
+      title: "लखनऊ में पलक सर्जरी – प्टोसिस, एंट्रोपियन, गांठ | डॉ. सौमिका सिंह",
       desc: "लखनऊ में डॉ. सौमिका सिंह द्वारा पलक विकारों — प्टोसिस (पलक का झुकना), एंट्रोपियन, एक्ट्रोपियन और पलक के ट्यूमर — का विशेषज्ञ निदान और सर्जिकल उपचार।"
     },
     'watering-eyes-tear-drainage-disorders': {
@@ -1636,23 +1640,23 @@ export default function ServiceDetail() {
       desc: "लखनऊ में डॉ. सौमिका सिंह द्वारा आंखों से पानी आने और आंसू नली (लैक्रिमल) के विकारों का विशेषज्ञ उपचार, जिसमें DCR सर्जरी शामिल है।"
     },
     'orbital-disorders-orbital-surgery': {
-      title: "ऑर्बिटल विकार और ऑर्बिटल सर्जरी | डॉ. सौमिका सिंह, लखनऊ",
+      title: "लखनऊ में ऑर्बिटल सर्जरी – थायरॉइड नेत्र रोग | डॉ. सौमिका सिंह",
       desc: "लखनऊ में डॉ. सौमिका सिंह द्वारा थायरॉइड नेत्र रोग, ऑर्बिटल ट्यूमर और फ्रैक्चर सहित ऑर्बिट (आँख के गड्ढे) के रोगों का निदान और सर्जिकल प्रबंधन।"
     },
     'eye-tumours-ocular-oncology': {
-      title: "आँखों के ट्यूमर और ओकुलर ऑन्कोलॉजी | डॉ. सौमिका सिंह",
-      desc: "लखनऊ में फ़ेलोशिप-प्रशिक्षित ओकुलर ऑन्कोलॉजी विशेषज्ञ द्वारा पलक, कंजंक्टाइवा और आँख के भीतर के ट्यूमर की संपूर्ण देखभाल।"
+      title: "लखनऊ में आँख के कैंसर और ट्यूमर का इलाज | डॉ. सौमिका सिंह",
+      desc: "लखनऊ में फ़ेलोशिप-प्रशिक्षित ओकुलर ऑन्कोलॉजी विशेषज्ञ डॉ. सौमिका सिंह द्वारा आँख के कैंसर तथा पलक, कंजंक्टाइवा और आँख के भीतर के ट्यूमर की जांच और उपचार।"
     },
     'socket-reconstruction-artificial-eye-rehabilitation': {
       title: "लखनऊ में कृत्रिम (नकली) आँख – सॉकेट पुनर्निर्माण | डॉ. सौमिका सिंह",
       desc: "आँख खो चुके रोगियों के लिए सॉकेट पुनर्निर्माण सर्जरी और कृत्रिम आँख (ओकुलर प्रोस्थेसिस) पुनर्वास — लखनऊ में डॉ. सौमिका सिंह द्वारा।"
     },
     'eye-trauma-eyelid-orbital-reconstruction': {
-      title: "नेत्र आघात और ऑर्बिटल पुनर्निर्माण | डॉ. सौमिका सिंह",
-      desc: "लखनऊ में ओकुलोप्लास्टी विशेषज्ञ डॉ. सौमिका सिंह द्वारा आँख, पलक और ऑर्बिट की चोटों के लिए आपातकालीन और पुनर्निर्माण सर्जरी।"
+      title: "लखनऊ में पलक और ऑर्बिटल चोट की सर्जरी | डॉ. सौमिका सिंह",
+      desc: "लखनऊ में ओकुलोप्लास्टी विशेषज्ञ डॉ. सौमिका सिंह द्वारा पलक की चोट, ऑर्बिटल फ्रैक्चर और आँख के गड्ढे की चोटों के लिए आपातकालीन और पुनर्निर्माण सर्जरी।"
     },
     'botox-eyelid-cosmetic-surgery-periocular-aesthetics': {
-      title: "लखनऊ में आंखों के आसपास बोटॉक्स – सौंदर्य उपचार | डॉ. सौमिका सिंह",
+      title: "लखनऊ में आंखों के आसपास बोटॉक्स और ब्लेफेरोप्लास्टी | डॉ. सौमिका सिंह",
       desc: "लखनऊ में ओकुलोप्लास्टी विशेषज्ञ डॉ. सौमिका सिंह द्वारा कॉस्मेटिक पलक सर्जरी, बोटॉक्स और आँखों के आसपास के सौंदर्य उपचार।"
     },
     'why-choose-an-oculoplasty-ocular-oncology-specialist': {
