@@ -35,6 +35,9 @@ const translations = {
     'home.trustFellowship': 'Fellowship-trained — Dr. Shroff\'s, New Delhi',
     'home.trustFico': 'MS (Ophth) · FICO (UK)',
     'home.trustReg': 'UP Medical Council · Reg. 137106',
+    'home.heroQualifications': 'MBBS • MS (Ophthalmology) • FICO (UK)',
+    'home.heroTagline': 'Fellowship-trained surgeon dedicated to the management of eyelid, lacrimal, orbital disorders and eye cancers.',
+    'home.meetDoctor': 'Meet Dr. Saumika',
 
     // Home - Commitment
     'home.commitmentTitle': 'Commitment to Excellence',
@@ -152,6 +155,9 @@ const translations = {
     'home.trustFellowship': 'फेलोशिप-प्रशिक्षित — डॉ. श्रॉफ़, नई दिल्ली',
     'home.trustFico': 'MS (ऑफ्थ) · FICO (UK)',
     'home.trustReg': 'यूपी मेडिकल काउंसिल · पंजीकरण 137106',
+    'home.heroQualifications': 'एमबीबीएस • एमएस (नेत्र विज्ञान) • एफआईसीओ (यूके)',
+    'home.heroTagline': 'पलकों, लैक्रिमल, ऑर्बिटल विकारों और आंखों के कैंसर के प्रबंधन के लिए समर्पित फेलोशिप-प्रशिक्षित सर्जन।',
+    'home.meetDoctor': 'डॉ. सौमिका के बारे में जानें',
 
     // Home - Commitment
     'home.commitmentTitle': 'उत्कृष्टता के प्रति प्रतिबद्धता',
