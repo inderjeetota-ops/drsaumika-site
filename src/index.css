@@ -29,3 +29,24 @@ html {
   }
 }
 
+
+/* Home hero: warm background on the right that matches the portrait's studio backdrop. */
+.hero-bg {
+  background: linear-gradient(180deg, #e9e1d9 0, #ffffff 340px);
+}
+@media (min-width: 1024px) {
+  .hero-bg {
+    background: linear-gradient(90deg, #ffffff 0%, #fbfaf7 45%, #e9e1d9 75%, #ded3c8 100%);
+  }
+}
+/* Portrait fades into the hero: bottom edge on mobile, left edge on desktop. */
+.hero-portrait {
+  -webkit-mask-image: linear-gradient(180deg, #000 72%, transparent 100%);
+  mask-image: linear-gradient(180deg, #000 72%, transparent 100%);
+}
+@media (min-width: 1024px) {
+  .hero-portrait {
+    -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 28%);
+    mask-image: linear-gradient(90deg, transparent 0%, #000 28%);
+  }
+}
